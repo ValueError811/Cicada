@@ -8,6 +8,7 @@ from backend.auth.schemas import BaseUser,new_user
 from backend.auth.routes import router as auth_router
 import uvicorn
 
+
 app = FastAPI()
 app.include_router(auth_router)
 
